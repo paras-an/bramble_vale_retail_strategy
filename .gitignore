@@ -1,0 +1,8 @@
+data_original/
+data_cleaned/
+outputs/
+*.zip
+.DS_Store
+__pycache__/
+.env*
+.venv/

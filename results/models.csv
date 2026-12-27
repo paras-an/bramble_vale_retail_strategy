@@ -1,0 +1,5 @@
+model,cv_r2,cv_rmse_gbp,baseline_cv_rmse_gbp
+"Size only (area, staff)",0.492,1262.12,1798.692
+"Site only (population, income, competitors, transport)",0.053,1722.288,1798.692
+Site + format,0.358,1418.261,1798.692
+Full model (size + site + format),0.557,1178.653,1798.692

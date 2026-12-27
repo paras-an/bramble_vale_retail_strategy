@@ -1,0 +1,6 @@
+,TOPSIS closeness (main),WSM score,VIKOR Q (lower is better),TOPSIS rank,WSM rank,VIKOR rank
+"Portview Square, Bristol",0.683,0.765,0.0,1,1,1
+"Riverside Wharf, Leeds",0.523,0.529,0.514,2,2,2
+"Lister Yard, Harrogate",0.507,0.429,0.769,3,3,3
+"Cornmarket Arcade, Oxford",0.497,0.381,0.947,4,5,4
+"Foundry Lane, Leicester",0.391,0.397,0.98,5,4,5
